@@ -117,7 +117,7 @@ tdb append --to family.tdb --fr cousin.vcf.gz
 
 Querying a database
 ===================
-Once we have a database created, we can then perform standard queries (documentation in progress). 
+Once we have a database created, we can then perform [[standard queries|Queries]]. 
 
 By default, results are written as a tsv to stdout. The output can be redirected to a file with `--output` (`-o`) and output with multiple formats using `--output-type` (`-O`).
 ```bash
